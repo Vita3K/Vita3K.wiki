@@ -1,0 +1,16 @@
+If you are wondering about websites and documents in order to gather information about certain parts of the Vita here is a nice list to start with. Probably more things should be added here, but for now it is a good compilation of useful sources. If what you are looking for isn't below, remember that Google is your friend. If it's not, remember that other Vita3K developers are your friends too. Ask them!
+
+**Developement channel:** #development at [Vita3K's Discord](https://discord.me/Vita3K)
+<br>
+
+Best wishes and happy coding!
+
+---
+
+## Documentation
+
+https://vitadevwiki.com/vita
+
+### GPU
+* https://wiki.henkaku.xyz/vita/SGX543
+* Ask other developers.
