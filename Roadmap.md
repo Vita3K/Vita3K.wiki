@@ -1,7 +1,12 @@
-This is a non-exhaustive list of current goals made possible with the support of our generous [patrons](https://www.patreon.com/Nekotekina).
+**Note:** Contents subject to change.
 
-## Short term goals
+# Long-term
+- Better performance
+- One commercial game playable
 
-## Medium term goals
+# Medium-term
+- Better homebrew compatibility
+- First proper release
 
-## Long term goals
+# Short-term
+- Source code cleanup to facilitate more developers
