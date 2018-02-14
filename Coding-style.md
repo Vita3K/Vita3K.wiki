@@ -4,6 +4,7 @@ We recommend to follow these guidelines when writing code for Vita3K. They aren'
 * `function_name`
 * `variable_name`
 * `TypeName`
+* `MACRO_NAME`
 
 **Special exception:** HLE function names, arguments and types should match those from the vitasdk headers. Cmd-clicking on an `EXPORT` `name` in Xcode should take you to the declaration in the vitasdk headers so it's easy to copy and paste the return type and arguments. Variables inside the function should follow the standard style though.
 
