@@ -15,7 +15,7 @@ Contains files related to reverse engineering efforts. Not strictly source code 
 Top-level source code directory. It was the intent that everything under here was source code, but that was before the main `CMakeLists.txt` moved to the root of the tree. Everything in `src` may get moved up to the root.
 
 ## `src/emulator`
-Source code of the emulator and libraries which are combined to build it.
+Source code of the emulator and libraries which are combined to build it. Please see [[emulator code structure]] for more detail.
 
 ## `src/external`
 Source code dependencies written by third parties go here. Some are git submodules and some are precompiled libraries. I'd like to move away from precompiled libraries if possible, but some of them (like Unicorn) are quite laborious to set up or build on Windows.
