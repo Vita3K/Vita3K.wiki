@@ -8,6 +8,8 @@ It's worth noting that each library generally falls into one of two categories:
 
 Stateful modules tend to have a public interface divided into data structures (`state.h`) and functions (`functions.h`). OOP is generally discouraged at the moment but it's not clear whether the current approach is better or just different. Certainly C++-style OOP tends to inflate compile times because naive C++ OOP lacks adequate implementation-hiding mechanisms.
 
+See [[recommended viewing]].
+
 # Structure
 ## `audio`
 Maintains audio-related state and mixes audio.
