@@ -7,7 +7,7 @@ The source code for Vita3K is hosted here on [GitHub](https://github.com/Vita3K/
 ### What are the system requirements I need to run it?
 The requirements for running Vita3K are still not fully known and may change a lot during its current development stage. The absolute **minimum requirements** for running the program are:
 * **CPU:** An x64 CPU;
-* **GPU:** An OpenGL 2.1 capable graphics card.
+* **GPU:** An OpenGL 4.1 capable graphics card.
 * **OS:** Windows 7/8/10, Linux, BSD (Must be a 64-bits OS).
 
 Windows only software requirements:
