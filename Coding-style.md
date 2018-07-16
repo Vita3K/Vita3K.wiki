@@ -25,12 +25,22 @@ Use the provided `.clang-format` rules. You don't have to do this all the time, 
 * Use standard types from `<cstdint>` when you need sized types such as `uint32_t`.
 
 # Git history
+
+## Commit messages
 Git commit messages should be of the form:
 
 > module: Summary text
 > 
 > Optional description.
 
-Where `module` is something like `gxm`. The summary should not end in a period. The description can be omitted if the summary explains the change enough.
+Where `module` is something like `gxm` (or `kernel/io` if it contains changes in multiple areas, or if the author wishes to specify the changes further, ie. `kernel/sync`).
 
-Merges should generally be done using a merge commit rather than a squash or rebase, unless the history is particularly messy (i.e., includes experiments or back and fore changes) and a squash would improve it.
+The summary should not end in a period. The description can be omitted if the summary explains the change enough.
+
+
+## Pull request merging
+* Pull request merges should generally be done using a Merge commit or a Rebase rather than a Squash, unless the history is particularly messy (i.e. includes experiments or back and fore changes) and a Squash would improve it.
+
+* If the changeset/PR in question contains significantly unrelated commits, prefer Rebasing to a Merge commit.
+
+* If the PR author has push-access, it is advised for everyone else to only review and not merge it, giving the change for further changes and selection of merge method to the original author.
