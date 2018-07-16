@@ -23,3 +23,14 @@ Use the provided `.clang-format` rules. You don't have to do this all the time, 
 * Don't comment out code -- just delete it.
 * Ensure that the every source file you modify has the newline at the end of file. Every line ends with "newline" and the end of file must have "newline" too, GitHub usually warns about it.
 * Use standard types from `<cstdint>` when you need sized types such as `uint32_t`.
+
+# Git history
+Git commit messages should be of the form:
+
+> module: Summary text
+> 
+> Optional description.
+
+Where `module` is something like `gxm`. The summary should not end in a period. The description can be omitted if the summary explains the change enough.
+
+Merges should generally be done using a merge commit rather than a squash or rebase, unless the history is particularly messy (i.e., includes experiments or back and fore changes) and a squash would improve it.
