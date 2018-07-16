@@ -22,7 +22,7 @@ Use the provided `.clang-format` rules. You don't have to do this all the time, 
 * If you have to comment, include the reasons to do that in the comment.
 * Don't comment out code -- just delete it.
 * Ensure that the every source file you modify has the newline at the end of file. Every line ends with "newline" and the end of file must have "newline" too, GitHub usually warns about it.
-* Use standard types from `<cstdint>` when you need sized types such as `uint32_t`.
+* Use standard types from `<cstdint>` when you need sized types such as `std::uint32_t`.
 
 # Git history
 
