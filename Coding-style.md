@@ -39,8 +39,8 @@ The summary should not end in a period. The description can be omitted if the su
 
 
 ## Pull request merging
-* Pull request merges should generally be done using a Merge commit or a Rebase rather than a Squash, unless the history is particularly messy (i.e. includes experiments or back and fore changes) and a Squash would improve it.
+* Pull request merges **should generally be done using a Rebase or a Merge commit rather than a Squash**, unless the history is particularly messy (i.e. includes experiments or back and fore changes) and a Squash would improve it.
 
-* If the changeset/PR in question contains significantly unrelated commits, prefer Rebasing to a Merge commit.
+* If the changeset/PR in question contains significantly unrelated commits, **prefer Rebasing to a Merge commit**.
 
 * If the PR author has push-access, it is advised for everyone else to only review and not merge it, giving the change for further changes and selection of merge method to the original author.
