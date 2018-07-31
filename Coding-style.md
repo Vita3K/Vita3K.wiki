@@ -3,6 +3,7 @@ We recommend to follow these guidelines when writing code for Vita3K. They aren'
 # Casing
 * `function_name`
 * `variable_name`
+* `CONSTANT_NAME`
 * `TypeName`
 * `MACRO_NAME`
 
