@@ -11,6 +11,8 @@ Vita3K supports *configuration* through config file (YAML). The config file will
 - lle-modules: A list of modules you want to run natively. Most used is libpgf
 - log-level: (dev)
 - pref-path: Custom install/VFS directory. Normally Vita3K installs and stores your game data in *C:\Users\XXX\AppData\Roaming\Vita3K\Vita3K* (on Windows), if you want your game data to install to another folder, this should be presents
+- background-image: The path to the image you want Vita3k to use as the background.
+- background-alpha: The alpha of the background (0.0 to 1.0).
   
   ![](https://user-images.githubusercontent.com/25717050/52165207-41f50180-2730-11e9-9083-eebd12059a69.png)
 
