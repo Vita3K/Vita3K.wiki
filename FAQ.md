@@ -17,7 +17,8 @@ Windows only software requirements:
 ---
 
 ### Does Vita3K support commercial games?
-**No**. The emulator is in an early stage of development and a lot of features required to run commercial games haven't been implemented yet.
+**Some**. The emulator is in an early stage of development and a lot of features required to run many commercial games haven't been implemented yet. Currently, many games made with GameMaker Engine works flawlessly.
+
 More games will be supported when the hardware/firmware emulation is accurate enough to run them. It all depends on the amount of developers working on this project, their skills, and free time, etc. Ignore any estimates and guesses you find out there.
 
 ---
