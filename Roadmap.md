@@ -2,11 +2,11 @@
 
 # Long-term
 - Better performance
-- One commercial game playable
+- First proper release
 
 # Medium-term
+- Better commercial game compatibility
 - Better homebrew compatibility
-- First proper release
 
 # Short-term
 - Source code cleanup to facilitate more developers
