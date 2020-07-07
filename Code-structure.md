@@ -14,7 +14,7 @@ Contains files related to reverse engineering efforts. Not strictly source code 
 ## `src`
 Top-level source code directory. It was the intent that everything under here was source code, but that was before the main `CMakeLists.txt` moved to the root of the tree. Everything in `src` may get moved up to the root.
 
-## `src/emulator`
+## `src/vita3k`
 Source code of the emulator and libraries which are combined to build it. Please see [[emulator code structure]] for more detail.
 
 ## `src/external`
@@ -23,5 +23,5 @@ Source code dependencies written by third parties go here. Some are git submodul
 ## `src/gen-modules`
 This tool generates stub HLE function source code and CMake files required to build them. Check out the [[module generation]] page for more detail.
 
-## `src/native-tool`
+## `src/tools`
 This directory contains code for a tool to run on the PS Vita hardware. It was written to aid in reverse engineering GXM shader data structures so the [[shaders]] could be implemented in GLSL.
