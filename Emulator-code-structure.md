@@ -29,8 +29,8 @@ OpenGL utilities, to ease management of OpenGL objects.
 ## `gxm`
 Defines GXM module state data structures.
 
-## `host`
-This is the interface between the emulator application and the HLE module exports. It groups together the other modules, and the resulting overall `HostState` structure is passed as a parameter to every HLE export.
+## `emuenv`
+This is the interface between the emulator application and the HLE module exports. It groups together the other modules, and the resulting overall `EmuEnvState` structure is passed as a parameter to every HLE export.
 
 ## `io`
 Input/Output such as file or TTY access.
