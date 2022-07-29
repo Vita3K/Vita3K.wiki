@@ -4,7 +4,10 @@
 * [[Game compatibility]]
 
 ## For Developers
+* [[Bridging]]
 * [[Code structure]]
 * [[Coding style]]
 * [[Developer information]]
+* [[Emulator code structure]]
+* [[Recommended viewing]]
 * [[Roadmap]]
