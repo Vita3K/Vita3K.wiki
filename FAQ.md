@@ -1,13 +1,13 @@
 ### What is Vita3K and where can I get it?
-Vita3K is an open-source experimental Sony PlayStation Vita emulator for Windows, Linux and Mac OS written in C++. It is currently capable of booting and playing homebrew games (see [Homebrew Compatibility List](https://github.com/Vita3K/homebrew-compatibility).
-The source code for Vita3K is hosted here on [GitHub](https://github.com/Vita3K/Vita3K/). You may grab the latest compiled revisions for Windows from [AppVeyor](https://ci.appveyor.com/project/Vita3K/vita3k/branch/master/artifacts) and Mac OS from [Travis](https://travis-ci.org/Vita3K/Vita3K/builds).
+Vita3K is an open-source experimental Sony PlayStation Vita emulator for Windows, Linux and Mac OS written in C++. It is currently capable of booting and playing commercial games see [Compatibility List](https://Vita3K.org/compatibility).
+The source code for Vita3K is hosted here on [GitHub](https://github.com/Vita3K/Vita3K/). You may grab the latest compiled revisions in [Website](https://vita3k.org).
 
 ---
 
 ### What are the system requirements I need to run it?
 The requirements for running Vita3K are still not fully known and may change a lot during its current development stage. The absolute **minimum requirements** for running the program are:
 * **CPU:** An x64 CPU;
-* **GPU:** An OpenGL 4.1 capable graphics card.
+* **GPU:** An OpenGL 4.4 capable graphics card.
 * **OS:** Windows 7/8/10, Linux, BSD (Must be a 64-bits OS).
 
 Windows only software requirements:
@@ -38,6 +38,9 @@ Most dev discussion happens on Discord, so be sure to hit us up on our [Discord 
 
 Find something you want to implement or improve (such as broken games, bugs, missing features, [Roadmap](https://github.com/Vita3K/Vita3K/wiki/Roadmap) goals, etc.), work on it, test your changes and send a [Pull Request](https://help.github.com/articles/using-pull-requests).
 
+Also you can contribute by participating in testing.
+Please visit the [compatibility repository](https://github.com/Vita3K/compatibility/issues) and submit your test results.
+
 ---
 
 ### There is some issue/feedback/comment that I want to report.
@@ -47,4 +50,5 @@ Please follow this guidelines before sending anything:
 - Check if the issue is meaningful for the team (e.g. "Persona 4 Golden doesn't work" is obvious and therefore useless);
 - Search older issues/forum threads to see if your issue was already submitted;
 - Use understandable English. It doesn't need to be perfect, but clear enough to understand your message;
-- While reporting issues, don't forget to include details about your system (OS, CPU, GPU, etc.), as well as the Vita3K.log file.
+- While reporting issues, don't forget to include details about your system (OS, CPU, GPU, etc.), as well as the Vita3K.log file;
+- Please do not post individual game issues. Please post them in the compatibility repository. There are currently so many games with problems that it is difficult to accept them all.
