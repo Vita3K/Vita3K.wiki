@@ -11,9 +11,9 @@ Best wishes and happy coding!
 
 ## Documentation
 
-https://playstationdev.wiki/psvitadevwiki/index.php/Main_Page
-https://wiki.henkaku.xyz/vita/Main_Page
-https://www.psdevwiki.com/ps3/PSVita
+* https://playstationdev.wiki/psvitadevwiki/index.php/Main_Page
+* https://wiki.henkaku.xyz/vita/Main_Page
+* https://www.psdevwiki.com/ps3/PSVita
 
 ### GPU
 * https://wiki.henkaku.xyz/vita/SGX543
