@@ -1,0 +1,76 @@
+# Usage
+## Setup
+### General items (needed for all installations and systems!)
+**System Firmware** can be found at Sony's official website. Please go to https://www.playstation.com/en-us/support/hardware/psvita/system-software/ or search for the appropriate page for your region.
+- This file will be called `PSVUPDAT.PUP`.
+
+**Font Firmware** can be fetched directly from Sony's servers by using the following shortened link (https://bit.ly/2P2rb0r) or this [direct link.](http://dus01.psp2.update.playstation.net/update/psp2/image/2019_0924/sd_8b5f60b56c3da8365b973dba570c53a5/PSP2UPDAT.PUP?dest=us)
+- This file will be called `PSP2UPDAT.PUP`.
+
+### Windows
+0. Verify that your device meets our minimum requirements. (TODO: add link)
+1. Get the latest release named `windows-latest.zip` from our [GitHub Releases page](https://github.com/Vita3K/Vita3K/releases) and place it somewhere you'll remember.
+2. Locate your `windows-latest.zip`, right click, and press `Extract all...` to extract the zip file. Optionally, you can rename the `windows-latest` folder to `Vita3K` or something else.
+3. Open the windows-latest folder, and launch Vita3k.exe
+4. Go through initial setup. When you are asked to install the firmware files, please install ***BOTH***, using either the buttons in the emulator ***OR*** the links at the top of this page.
+5. Vita3K is now ready to use!
+
+### Linux (Non-Arch)
+0. Verify that your device meets our minimum requirements. (TODO: add link)
+1. Get the latest release named `ubuntu-latest.zip` from our [GitHub Releases page](https://github.com/Vita3K/Vita3K/releases) and place it somewhere you'll remember. Despite being named ubuntu-latest, this release should work on most, if not all Linux distributions.
+2. Locate your `ubuntu-latest.zip` and extract it. This can be done through the cli (`mkdir ubuntu-latest; unzip ubuntu-latest.zip -d ubuntu-latest; rm ubuntu-latest.zip`), though most file managers provide the ability to extract through a right click menu. Optionally, you can rename the `ubuntu-latest` folder to `Vita3K` or something else.
+3. Open the ubuntu-latest folder, and launch the Vita3K executable. You may be required to add the executable permission to the executable. This can be done through the cli (`chmod +x Vita3K`), though most file managers provide the ability to mark a file as executable through Right Click -> Properties -> Permissions.
+4. Go through initial setup. When you are asked to install the firmware files, please install ***BOTH***, using either the buttons in the emulator ***OR*** the links at the top of this page.
+5. Vita3K is now ready to use!
+
+### Linux (Arch/AUR)
+0. Verify that your device meets our minimum requirements. (TODO: add link)
+1. Choose either `vita3k-git` or `vita3k-bin` to install from the AUR. 
+- If you choose the -git version, Vita3K will be cloned and built on your system, and updates will be available from your AUR helper, which will check the git for updates.
+- If you choose the -bin version, then the binary release will be downloaded and installed to your system, and updates will be available from within the application or via the updater script (`/opt/vita3k/update-vita3k.sh`)
+2. Install the appropriate version using your AUR helper. This will often be one of the following.
+- yay: `yay -S vita3k-git` or `yay -S vita3k-bin`
+- paru: `paru -S vita3k-git` or `paru -S vita3k-bin`
+3. Run `vita3k` in your terminal
+4. Go through initial setup. When you are asked to install the firmware files, please use ***BOTH*** links above.
+5. Vita3K is now ready to use!
+
+### MacOS
+0. Verify that your device meets our minimum requirements. (TODO: add link)
+1. TODO: all of this
+
+### Android
+0. Verify that your device meets our minimum requirements. (TODO: add link)
+1. Download the latest Android release from our [Android GitHub Releases page.](https://github.com/Vita3K/Vita3K-Android/releases/latest)
+2. Locate the appropriate .apk file you have just downloaded, and install it using your file manager of choice.
+3. Launch Vita3K.
+4. Go through initial setup. When you are asked to install the firmware files, please install ***BOTH***, using either the buttons in the emulator ***OR*** the links at the top of this page.
+5. Vita3K is now ready to use!
+
+## Texture Import/Export (PC only for now!)
+Texture Import/Export allows textures to be exported and imported on the fly using Vita3K. This allows texture packs to be created for games running under Vita3K.
+
+### Texture locations
+**Windows**: Locate the folder with Vita3k.exe. There will be a folder titled `textures`. 
+
+**MacOS**: TODO 
+
+**Linux**: Locate the folder with the Vita3K executable. There will be a folder titled `textures`. (This will eventually change to `$HOME/.local/share/textures/`)
+
+For all systems, exported textures will be in `textures/export/TITLEID/` where `TITLEID` is the appropriate Title ID for your game.
+
+For all systems, imported textures will be in `textures/import/TITLEID/` where `TITLEID` is the appropriate Title ID for your game. This is where you would place texture packs.
+
+### Using Texture Import/Export
+Texture Import/Export is disabled by default. To ***ENABLE*** texture import or export, open Vita3K and go to `Configuration -> Settings -> GPU` and scroll down. You can then tick the box to enable either import or export. If export is enabled, Vita3K will dump the textures as they are loaded/requested by the game. Thus, to dump a texture you must see it in-game.
+
+Here, you can also choose the format for your textures. 
+- PNG will dump the rendered textures in `.png` format. This format is supported by most image viewers and devices, and is easily editable. However, it has a few drawbacks. `.png` may lose texture quality because of compression and conversion to 8-bit per component format. This format also does not support mipmaps and cubemaps.
+- DDS (DirectDraw Surface) contains the raw texture in .dds format. This kind of texture will NOT have compression applied. Additionally, DDS supports mipmaps and cubemaps. The main drawback of .dds is that it is not widely supported, but some image editors like GIMP are able to view and edit it. 
+  - It is worth noting that if the raw .dds texture was compressed, it will still be compressed in the dump.
+
+
+Texture Import/Export is renderer-agnostic, meaning you can use it in both OpenGL and Vulkan.
+
+I wanna add something about the naming scheme of textures but i forgot how that works, something with the hash Vita3K does for the texture...
+
