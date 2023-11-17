@@ -1,14 +1,14 @@
 ### What is Vita3K and where can I get it?
 Vita3K is an open-source experimental Sony PlayStation Vita emulator for Windows, Linux and Mac OS written in C++. It is currently capable of booting and playing commercial games see [Compatibility List](https://Vita3K.org/compatibility).
-The source code for Vita3K is hosted here on [GitHub](https://github.com/Vita3K/Vita3K/). You may grab the latest compiled revisions in [Website](https://vita3k.org).
+The source code for Vita3K is hosted here on [GitHub](https://github.com/Vita3K/Vita3K/). You may grab the latest compiled revisions on the [Website](https://vita3k.org) or from the [GitHub releases page](https://github.com/Vita3K/Vita3K/releases).
 
 ---
 
 ### What are the system requirements I need to run it?
 The requirements for running Vita3K are still not fully known and may change a lot during its current development stage. The absolute **minimum requirements** for running the program are:
-* **CPU:** An x64 CPU;
-* **GPU:** An OpenGL 4.4 capable graphics card.
-* **OS:** Windows 7/8/10, Linux, BSD (Must be a 64-bits OS).
+* **CPU:** An x64 CPU
+* **GPU:** An OpenGL 4.4 and/or Vulkan 1.0 capable graphics card
+* **OS:** Windows 7/8/10, Linux, MacOS 12, BSD (?) (Must be a 64-bit OS)
 
 Windows only software requirements:
 * [Visual C++ Redistributable Packages for Visual Studio 2015](http://www.microsoft.com/en-us/download/details.aspx?id=48145);
