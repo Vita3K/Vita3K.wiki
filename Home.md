@@ -3,6 +3,7 @@
 ## For Users
 * [[FAQ]]
 * [[Game compatibility]]
+* [[Usage]]
 
 ## For Developers
 * [[Bridging]]
