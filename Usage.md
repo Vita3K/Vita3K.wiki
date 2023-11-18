@@ -45,7 +45,7 @@
 - yay: `yay -S vita3k-git` or `yay -S vita3k-bin`
 - paru: `paru -S vita3k-git` or `paru -S vita3k-bin`
 3. Run `vita3k` in your terminal.
-4. Go through initial setup. When you are asked to install the firmware files, please use ***BOTH*** links above.
+4. Go through initial setup. When you are asked to install the firmware files, please install ***BOTH***, using either the buttons in the emulator ***OR*** the links at the top of this page.
 5. Vita3K is now ready to use!
 
 ### MacOS
