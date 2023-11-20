@@ -8,7 +8,7 @@
 - This file will be called `PSP2UPDAT.PUP`.
 
 ### Windows
-0. Verify that your device meets our minimum requirements. (TODO: add link)
+0. Verify that your device meets our [minimum requirements](https://github.com/Vita3K/Vita3K/wiki/FAQ#what-are-the-system-requirements-i-need-to-run-it).
 1. Get the latest release named `windows-latest.zip` from our [GitHub Releases page](https://github.com/Vita3K/Vita3K/releases) and place it somewhere you'll remember.
 2. Locate your `windows-latest.zip`, right click, and press `Extract all...` to extract the zip file. Optionally, you can rename the `windows-latest` folder to `Vita3K` or something else.
 3. Open the windows-latest folder, and launch Vita3k.exe
@@ -16,7 +16,7 @@
 5. Vita3K is now ready to use!
 
 ### Linux (Ubuntu, Debian, Fedora, and other non-Arch systems)
-0. Verify that your device meets our minimum requirements. (TODO: add link)
+0. Verify that your device meets our [minimum requirements](https://github.com/Vita3K/Vita3K/wiki/FAQ#what-are-the-system-requirements-i-need-to-run-it).
 1. Get the latest release named `ubuntu-latest.zip` from our [GitHub Releases page](https://github.com/Vita3K/Vita3K/releases) and place it somewhere you'll remember. Despite being named ubuntu-latest, this release should work on most, if not all Linux distributions.
 2. Locate your `ubuntu-latest.zip` and extract it. This can be done through the cli (`mkdir ubuntu-latest; unzip ubuntu-latest.zip -d ubuntu-latest; rm ubuntu-latest.zip`), though most file managers provide the ability to extract through a right click menu. Optionally, you can rename the `ubuntu-latest` folder to `Vita3K` or something else.
 3. Open the ubuntu-latest folder, and launch the Vita3K executable.
@@ -25,7 +25,7 @@
 5. Vita3K is now ready to use!
 
 ### Linux (AppImage)
-0. Verify that your device meets our minimum requirements. (TODO: add link)
+0. Verify that your device meets our [minimum requirements](https://github.com/Vita3K/Vita3K/wiki/FAQ#what-are-the-system-requirements-i-need-to-run-it).
 1. Get the latest AppImage release (`Vita3K-x86_64.AppImage`) from our [GitHub Releases page](https://github.com/Vita3K/Vita3K/releases) and place it somewhere you'll remember.
 - With the AppImage build, updates will be handled with [AppImageUpdate](https://github.com/AppImageCommunity/AppImageUpdate). You can grab their release from their [GitHub Releases page](https://github.com/AppImageCommunity/AppImageUpdate/releases).
   - You'll likely want `AppImageUpdate-x86_64.AppImage`.
@@ -37,7 +37,7 @@
 4. Vita3K is now ready to use!
 
 ### Linux (Arch/AUR)
-0. Verify that your device meets our minimum requirements. (TODO: add link)
+0. Verify that your device meets our [minimum requirements](https://github.com/Vita3K/Vita3K/wiki/FAQ#what-are-the-system-requirements-i-need-to-run-it).
 1. Choose either `vita3k-git` or `vita3k-bin` to install from the AUR. 
 - If you choose the -git version, Vita3K will be cloned and built on your system, and updates will be available from your AUR helper, which will check the git for updates.
 - If you choose the -bin version, then the binary release will be downloaded and installed to your system, and updates will be available from within the application or via the updater script (`/opt/vita3k/update-vita3k.sh`)
@@ -49,16 +49,18 @@
 5. Vita3K is now ready to use!
 
 ### MacOS
-0. Verify that your device meets our minimum requirements. (TODO: add link)
+0. Verify that your device meets our [minimum requirements](https://github.com/Vita3K/Vita3K/wiki/FAQ#what-are-the-system-requirements-i-need-to-run-it).
 1. TODO: all of this
 
 ### Android
-0. Verify that your device meets our minimum requirements. (TODO: add link)
+0. Verify that your device meets our [minimum requirements](https://github.com/Vita3K/Vita3K/wiki/FAQ#what-are-the-system-requirements-i-need-to-run-it).
 1. Download the latest Android release from our [Android GitHub Releases page.](https://github.com/Vita3K/Vita3K-Android/releases/latest)
 2. Locate the appropriate .apk file you have just downloaded, and install it using your file manager of choice.
 3. Launch Vita3K.
 4. Go through initial setup. When you are asked to install the firmware files, please install ***BOTH***, using either the buttons in the emulator ***OR*** the links at the top of this page.
 5. Vita3K is now ready to use!
+
+---
 
 ## Installing Games
 ### VITAMIN DUMPS ARE COMMERCIAL GAMES IN .VPK FORMAT. THEY ARE NOT, AND WILL NEVER BE SUPPORTED. .VPK SHOULD BE ***ONLY*** FOR HOMEBREW.
@@ -73,7 +75,7 @@ Open the emulator and select File, then the appropriate file format that your ga
 - **Decrypted** dumps are often in **.zip** format. These dumps do not contain a license, and are decrypted already. These dumps often come from [FAGDec](https://github.com/TeamFAPS/PSVita-RE-tools#fagdec-usage) or [psvpfstools](https://github.com/motoharu-gosuto/psvpfstools) decryption.
 - TODO: more info about licenses and encrypting/decrypting?
 - **.pkg** games are encrypted, and are packages downloaded directly from Sony's servers.
-  - **.pkg** games ***REQUIRE*** a license or zRIF string. You can acquire the license from your physical PS Vita using the [NoNpDrm plugin](https://github.com/TheOfficialFloW/NoNpDrm)
+  - **.pkg** games ***REQUIRE*** a license (work.bin/.rif) or zRIF string. You can acquire the license from your physical PS Vita using the [NoNpDrm plugin](https://github.com/TheOfficialFloW/NoNpDrm)
     - A zRIF string is a base64 representation of the original license file. You can convert between them if you do so desire [using this site](https://rawgit.com/mmozeiko/pkg2zip/online/zrif.html).
   - If you acquire a license for a game that you do not own, this is ***Piracy***. Do not ask us where to get licenses. You will not receive support from us.
 - ***IF YOU ACQUIRE A LICENSE FOR A GAME YOU DO NOT OWN, THIS IS PIRACY. DO NOT ASK US WHERE TO GET LICENSES. YOU WILL NOT RECEIVE SUPPORT FROM US.***
@@ -81,6 +83,8 @@ Open the emulator and select File, then the appropriate file format that your ga
 
 ### Dumping Instructions
 TODO: create dumping guide ([Don't use MaiDump or Vitamin!](https://gist.github.com/yifanlu/bcc8ebb102704ae136c650a912c6f70c))
+
+---
 
 ## Texture Import/Export (PC only for now!)
 Texture Import/Export allows textures to be exported and imported on the fly using Vita3K. This allows texture packs to be created for games running under Vita3K.
@@ -90,11 +94,11 @@ Texture Import/Export allows textures to be exported and imported on the fly usi
 
 **MacOS**: TODO 
 
-**Linux**: Locate the folder with the Vita3K executable. There will be a folder titled `textures`. (This will eventually change to `$HOME/.local/share/textures/`)
+**Linux**: `$HOME/.local/share/Vita3K/textures/` by default if your distro supports XDG_DATA_DIRS, else it will be placed next to the binary in a folder titled `textures`.
 
-For all systems, exported textures will be in `textures/export/TITLEID/` where `TITLEID` is the appropriate Title ID for your game.
+For all systems, **exported** textures will be in `textures/export/TITLEID/` where `TITLEID` is the appropriate Title ID for your game.
 
-For all systems, imported textures will be in `textures/import/TITLEID/` where `TITLEID` is the appropriate Title ID for your game.
+For all systems, **imported** textures will be in `textures/import/TITLEID/` where `TITLEID` is the appropriate Title ID for your game.
   - This is where you would place texture packs.
 
 ### Using Texture Import/Export
