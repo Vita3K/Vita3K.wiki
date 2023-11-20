@@ -6,20 +6,24 @@ The source code for Vita3K is hosted here on [GitHub](https://github.com/Vita3K/
 
 ### What are the system requirements I need to run it?
 The requirements for running Vita3K are still not fully known and may change a lot during its current development stage. The absolute **minimum requirements** for running the program are:
-* **CPU:** An x64 CPU
-* **GPU:** An OpenGL 4.4 and/or Vulkan 1.0 capable graphics card
+* **CPU:** A **64-bit** x86_64 or ARM CPU.
+  * ARM Mac's are supported.
+  * aarch64 is supported if building from source, but a custom ffmpeg may be needed.
+* **GPU:** An OpenGL 4.4 and/or Vulkan 1.0 capable GPU
+  * Mali GPU's seem to commonly have bugs on Android 10 due to poor driver support. If you are able to, consider upgrading.
 * **OS:** Windows 7/8/10, Linux, MacOS 12, BSD (?) (Must be a 64-bit OS)
+  * Android builds theoretically support Android 7 and up. In practice, Android 10-13 seem to do the best.
 
 Windows only software requirements:
 * [Visual C++ Redistributable Packages for Visual Studio 2015](http://www.microsoft.com/en-us/download/details.aspx?id=48145);
-* [DirectX End-User Runtime Web Installer](https://www.microsoft.com/en-us/download/details.aspx?id=35).
+* [DirectX End-User Runtime Web Installer](https://www.microsoft.com/en-us/download/details.aspx?id=35). (not needed anymore?)
 
 ---
 
 ### Does Vita3K support commercial games?
-**Some**. The emulator is in an early stage of development and a lot of features required to run many commercial games haven't been implemented yet. Currently, many games made with GameMaker Engine work flawlessly.
+**Yes**. Development on the emulator is steady, but we currently boast over 50% of tested games being marked as playable. Not every title is supported though, so don't expect a flawless experience. Most (but not all) exclusives are ingame or fully playable.
 
-More games will be supported when the hardware/firmware emulation is accurate enough to run them. It all depends on the amount of developers working on this project, their skills, and free time, etc. Ignore any estimates and guesses you find out there.
+More games will be supported in time. It all depends on the amount of developers working on this project, their skills, and free time, etc. Ignore any estimates and guesses you find out there.
 
 ---
 
