@@ -87,7 +87,17 @@ TODO: create dumping guide ([Don't use MaiDump or Vitamin!](https://gist.github.
 ---
 
 ## Texture Import/Export (PC only for now!)
+
 Texture Import/Export allows textures to be exported and imported on the fly using Vita3K. This allows texture packs to be created for games running under Vita3K.
+
+
+### General Information
+
+Under Vita3K, each processed texture is issued a unique hash. This hash is based on the the exact content of the first [mip](https://en.wikipedia.org/wiki/Mipmap) of the first face of the texture. Some information is also added (texture [format](https://www.khronos.org/opengl/wiki/Image_Format), [swizzle](https://en.wikipedia.org/wiki/Swizzling_(computer_graphics)), dimensions and if it is [gamma corrected](https://en.wikipedia.org/wiki/Gamma_correction)) in order to calculate this hash. This hash is a 64-bit hash. When a texture is exported, the filename of the hash is the hash of the texture calculated by Vita3K in hexadecimal format. 
+
+For texture ***importing***, when Vita3K attempts to load a texture, it first calculates the hash of the texture, and then proceeds to check if a texture with a filename matching the original hash exists within the import folder. If a file is found with a name matching the original hash, then Vita3K will instead load that texture.
+
+***TL;DR***: Textures exported from texture import under the GPU tab do NOT have their original filename. Thus, when replacing textures, filenames matching Vita3K's unique hashing system must be used.
 
 ### Texture locations
 **Windows**: Locate the folder with Vita3k.exe. There will be a folder titled `textures`. 
@@ -111,6 +121,3 @@ Here, you can also choose the format for your textures.
 
 
 Texture Import/Export is renderer-agnostic, meaning you can use it in both OpenGL and Vulkan.
-
-I wanna add something about the naming scheme of textures but I forgot how that works, something with the hash Vita3K does for the texture...
-
