@@ -5,7 +5,7 @@ The Vita3K patching system is designed for things like "60 FPS" patches, similar
 > [!WARNING]
 > This system is NOT fully compatible with VitaGrafix patches... yet. You will need to use Vita3K specific patches.
 
-There are two places you can add patch code:
+Within the Vita3K `patch` folder, there are two places you can add patch code:
 
 1. A `.txt` file with the game's Title ID. It can also contain multiple Title IDs, and can also contain arbitrary text (such as `PCS0000_60FPS.txt`)
 2. A global `patchlist.txt` file
@@ -60,7 +60,7 @@ A patch's segments are formatted like so:
 ```
 # Comments are also supported
 # <byte> can also be a helper call, like t1_mov(0, 1)
-<seg>:<offset> <byte1> <byte2> <...byteN>
+<seg>:<offset> <hex1> <hex2> <...hexN>
 ```
 
 Need help? Take a look at the [example](#example).
