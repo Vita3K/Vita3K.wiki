@@ -43,7 +43,7 @@ the binary is `eboot.bin` by default, so it is optional:
 
 # Writing Patches
 
-Finding what you need to patch requires some reverse-engineering and technical know-how. A good guide, written for VitaGrafix, can be found here: https://wp.yuki.pet/make-your-own-patch-for-vitagrafix/
+Finding what you need to patch requires some reverse-engineering and technical know-how. A good guide, written for VitaGrafix, can be found here: https://wp.yuki.pet/make-your-own-patch-for-vitagrafix/ ([archive.org](https://web.archive.org/web/20260113022855/https://wp.yuki.pet/make-your-own-patch-for-vitagrafix/), [archive.ph](https://archive.ph/JMyNw))
 
 The same principles apply, the format and helpers you are given by Vita3K are a little bit different though.
 
