@@ -11,7 +11,7 @@ Best wishes and happy coding!
 
 ## Documentation
 
-* https://playstationdev.wiki/psvitadevwiki/index.php/Main_Page
+* https://www.psdevwiki.com/vita/
 * https://wiki.henkaku.xyz/vita/Main_Page
 * https://www.psdevwiki.com/ps3/PSVita
 
