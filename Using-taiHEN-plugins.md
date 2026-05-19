@@ -63,7 +63,6 @@ ur0:app/MLCL00001/henkaku.skprx
 ur0:path/to/another.skprx
 ur0:tai/plugin3.skprx
 ur0:data/tai/plugin4.skprx
-ur0:data/tai/plugin5.skprx
 # titleid for SceSettings
 *NPXS10015
 ur0:app/MLCL00001/henkaku.suprx
@@ -71,6 +70,9 @@ ur0:data/tai/some_settings_plugin.suprx
 # titleid for Package Installer
 *NPXS10031
 ur0:path/to/some_pkg_installer_plgin.suprx
+# Gravity Rush (USA)
+*PCSA00011
+ur0:tai/game_plugins/vitagrafix.suprx
 # titleid for SceShell is special (does not follow the XXXXYYYYY format)
 *main
 ur0:app/MLCL00001/henkaku.skprx
@@ -91,6 +93,9 @@ ur0:tai/user_plugin.suprx
 *KERNEL
 ur0:tai/kplugin1.skprx
 ur0:another_directory/kernel_plugin.skprx
+# Persona 4 Golden
+*PCSA00120
+ur0:tai/vitagrafix.suprx
 ```
 
 You shouldn't worry about having `henkaku.skprx` or `henkaku.suprx`, since they are for disabling codesigning checks and other physical PS Vita patches.
