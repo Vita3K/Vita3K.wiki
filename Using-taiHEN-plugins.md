@@ -14,7 +14,7 @@
 ```txt
 # taiHEN config
 *KERNEL
-ux0:tai/kubridge.skprx
+ur0:tai/kubridge.skprx
 ```
 5. Save the file
 6. That's all :)
