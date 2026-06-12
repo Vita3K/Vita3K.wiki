@@ -57,6 +57,18 @@ Please follow this guidelines before sending anything:
 - While reporting issues, don't forget to include details about your system (OS, CPU, GPU, etc.), as well as the Vita3K.log file;
 - Please do not post individual game issues. Please post them in the compatibility repository. There are currently so many games with problems that it is difficult to accept them all.
 
+
+---
+
+### How do i use portable mode?
+Portable mode is a configuration where EVERY file of the emulator is in the same place (or very close to) as the emulator executable itself
+To use it you must:
+1. Create a folder named `portable` next to the executable/.app/AppImage
+2. Open the emulator and close it to generate the folders inside `portable`
+3. Once the folders are generated, place *your* config.yml inside `portable`, overwriting it
+4. Move your vitafs to the `fs` folder inside `portable`, you should have something like this: `portable/fs/ux0`
+5. Move your patches/configs also inside `portable` they folders are self explanatory so no need to go over each one
+
 ---
 
 ### Where can I find the emulator's installed files?
