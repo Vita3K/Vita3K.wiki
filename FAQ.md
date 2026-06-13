@@ -67,7 +67,7 @@ Please follow this guidelines before sending anything:
   2. Open the emulator and close it to generate the folders inside `portable`
   3. Once the folders are generated, place *your* config.yml inside `portable`, overwriting it
   4. Move your vitafs to the `fs` folder inside `portable`, you should have something like this: `portable/fs/ux0`
-  5. Move your patches/configs also inside `portable` they folders are self explanatory so no need to go over each one
+  5. Move your patches/configs also inside `portable` these folders are self explanatory so no need to go over each one
 
 ---
 
