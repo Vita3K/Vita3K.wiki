@@ -38,10 +38,7 @@ Where `module` is something like `gxm` (or `kernel/io` if it contains changes in
 
 The summary should not end in a period. The description can be omitted if the summary explains the change enough.
 
-
 ## Pull request merging
-* Pull request merges **should generally be done using a Rebase or a Merge commit rather than a Squash**, unless the history is particularly messy (i.e. includes experiments or back and fore changes) and a Squash would improve it.
-
-* If the PR in question contains unrelated commits, **prefer Rebasing to a Merge commit**.
+* Pull request merges **should generally be done using a squash**, unless the merger/author thinks keeping the different commits is important (either for archival, debugging or bisect purposes), in that case, it should be a rebase and merge
 
 * If the PR author has push-access, it is advised for everyone else to only review and not merge it, giving the change for further changes and selection of merge method to the original author.
